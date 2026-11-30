@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply — 646 Growth</title>
+<meta name="description" content="Apply to work with 646 Growth. Tell us about your business and we'll reach out to schedule a strategy call.">
+<link rel="canonical" href="https://646growth.com/apply/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  .apply{background:var(--paper);padding:72px 0 104px}
+  .apply .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start;max-width:1080px}
+  .apply h1{font-size:clamp(36px,5vw,56px);margin:20px 0 18px}
+  .apply .intro{font-size:17px;max-width:420px;margin-bottom:28px}
+  .apply .steps-mini{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+  .apply .steps-mini div{background:var(--white);padding:14px 16px;font-size:14.5px;color:var(--text)}
+  .apply .steps-mini b{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.14em;display:block;margin-bottom:4px}
+  .card{background:var(--white);border:1px solid var(--line);padding:32px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+  .field label{font-size:13px;font-weight:600;color:var(--text)}
+  .field label span{color:var(--muted);font-weight:400}
+  .field input,.field select{height:46px;border:1px solid #CFD3D8;background:#fff;padding:0 12px;font:inherit;font-size:15px;color:var(--text);width:100%}
+  .field input:focus,.field select:focus{outline:2px solid var(--lime);outline-offset:0;border-color:var(--ink)}
+  .consent{border-top:1px solid var(--line);margin-top:8px;padding-top:20px}
+  .consent p{font-size:13.5px;color:var(--muted);line-height:1.55;margin-bottom:12px}
+  .consent label{display:grid;grid-template-columns:18px 1fr;gap:10px;align-items:start;font-size:13.5px;color:var(--text);margin-bottom:10px;cursor:pointer}
+  .consent input{width:18px;height:18px;margin-top:2px;accent-color:var(--ink)}
+  .consent .fine{font-size:12.5px;color:var(--muted);margin:12px 0 0}
+  .consent a{text-decoration:underline;text-underline-offset:3px}
+  .card .btn{width:100%;margin-top:20px}
+  .hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+  .done{display:none;background:var(--white);border:1px solid var(--line);padding:40px 32px;text-align:center}
+  .done h2{font-size:28px;margin-bottom:10px}
+  .done p{margin-bottom:22px}
+  .err{display:none;color:#B42318;font-size:13.5px;margin-top:12px}
+  @media (max-width:900px){.apply .wrap{grid-template-columns:1fr;gap:36px}.grid2{grid-template-columns:1fr}.card{padding:24px 20px}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="646 Growth home"><span class="mark"><i></i><i></i></span><span><span class="num">646</span> GROWTH</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="/#services">Services</a>
+      <a href="/#method">Method</a>
+      <a href="/#faq">FAQ</a>
+      <a class="btn btn-lime" href="/#book">Book a call</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<section class="apply">
+  <div class="wrap">
+    <div>
+      <div class="label">Apply</div>
+      <h1>Tell us where you're at. We'll tell you where the leak is.</h1>
+      <p class="intro">Fill this out and someone from the 646 Growth team will reach out to set up a 30-minute strategy call. No pitch deck, no packages — just a look at your numbers.</p>
+      <div class="steps-mini">
+        <div><b>01</b>Submit the application below.</div>
+        <div><b>02</b>We review it and reach out by email, phone, or text (if you opt in) within one business day.</div>
+        <div><b>03</b>We get on a call and map the specific bottleneck in your revenue engine.</div>
+      </div>
+    </div>
+
+    <div>
+      <form class="card" id="applyForm" action="https://api.web3forms.com/submit" method="POST" novalidate>
+        <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="subject" value="New 646 Growth application">
+        <input type="hidden" name="from_name" value="646growth.com">
+        <input type="hidden" name="source_page" value="https://646growth.com/apply/">
+        <input type="hidden" name="consent_timestamp" id="consentTs" value="">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+        <div class="grid2">
+          <div class="field"><label for="fn">First name</label><input id="fn" name="first_name" type="text" autocomplete="given-name" required></div>
+          <div class="field"><label for="ln">Last name</label><input id="ln" name="last_name" type="text" autocomplete="family-name" required></div>
+        </div>
+        <div class="field"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="ph">Phone number</label><input id="ph" name="phone" type="tel" autocomplete="tel" placeholder="(201) 555-0123" required></div>
+        <div class="grid2">
+          <div class="field"><label for="biz">Business or website <span>(optional)</span></label><input id="biz" name="business" type="text"></div>
+          <div class="field"><label for="rev">Current monthly revenue <span>(optional)</span></label>
+            <select id="rev" name="monthly_revenue">
+              <option value="">Select one</option>
+              <option>Under $10k</option>
+              <option>$10k – $30k</option>
+              <option>$30k – $100k</option>
+              <option>$100k – $300k</option>
+              <option>$300k+</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="consent">
+          <p>By selecting the following options, you authorize 646 Growth LLC to send text messages with offers and other information, possibly using automated technology, to the number you provided.</p>
+          <label><input type="checkbox" name="sms_consent_transactional" value="yes"> I consent to receive customer care, application update, and appointment reminder text messages from 646 Growth LLC.</label>
+          <label><input type="checkbox" name="sms_consent_marketing" value="yes"> I consent to receive marketing and promotional text messages from 646 Growth LLC. Consent is not a condition of purchase.</label>
+          <p class="fine">Message frequency will vary. Msg &amp; data rates may apply. Reply HELP for help or STOP to cancel. Your phone number and SMS consent are never shared with or sold to third parties. Click for <a href="/privacy-policy/">Privacy Policy</a> and <a href="/terms-of-service/">Terms and Conditions</a>.</p>
+        </div>
+
+        <button class="btn btn-lime" type="submit" id="submitBtn">Submit application</button>
+        <div class="err" id="formErr">Something went wrong sending that. Email us at <a href="mailto:support@646growth.com">support@646growth.com</a> and we'll take it from there.</div>
+      </form>
+
+      <div class="done" id="done">
+        <div class="label plain" style="margin-bottom:14px">Application received</div>
+        <h2>Thanks — we've got it.</h2>
+        <p>Someone from the team will reach out within one business day. Want to skip the wait? Grab a time now.</p>
+        <a class="btn btn-dark" href="/#book">Book a call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="/" style="margin-bottom:16px"><span class="mark"><i></i><i></i></span><span><span class="num">646</span> GROWTH</span></a>
+        <address>646 Growth LLC<br>5451 NW 76th Place<br>Pompano Beach, FL 33073</address>
+      </div>
+      <div><h4>Site</h4><a href="/#services">Services</a><a href="/#method">Method</a><a href="/#fit">Who it's for</a><a href="/#faq">FAQ</a></div>
+      <div><h4>Start</h4><a href="/apply/">Apply</a><a href="/#book">Book a call</a><a href="mailto:support@646growth.com">support@646growth.com</a></div>
+      <div><h4>Legal</h4><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a></div>
+    </div>
+    <div class="foot-legal"><span>© 2026 646 Growth LLC. All rights reserved.</span><span>646GROWTH.COM</span></div>
+  </div>
+</footer>
+
+<script>
+  var t=document.getElementById('navToggle'),l=document.getElementById('navLinks');
+  t.addEventListener('click',function(){var o=l.classList.toggle('open');t.setAttribute('aria-expanded',o)});
+
+  var f=document.getElementById('applyForm'),btn=document.getElementById('submitBtn'),err=document.getElementById('formErr');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!f.checkValidity()){f.reportValidity();return}
+    document.getElementById('consentTs').value=new Date().toISOString();
+    btn.disabled=true;btn.textContent='Sending…';err.style.display='none';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){return r.json()})
+      .then(function(d){
+        if(d&&d.success){f.style.display='none';document.getElementById('done').style.display='block';window.scrollTo({top:0,behavior:'smooth'})}
+        else{throw new Error(d&&d.message||'send failed')}
+      })
+      .catch(function(){err.style.display='block';btn.disabled=false;btn.textContent='Submit application'});
+  });
+</script>
+</body>
+</html>
